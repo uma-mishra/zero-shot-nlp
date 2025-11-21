@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Zero-Shot Text Classification</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>Zero-Shot Text Classifier</h1>
+
+    <label for="text">Enter text</label>
+    <textarea id="text" placeholder="Type or paste text here..."></textarea>
+
+    <label for="labels">Enter labels (comma separated)</label>
+    <input id="labels" placeholder="e.g. sports, business, politics">
+
+    <div class="actions">
+      <button id="classifyBtn">Classify</button>
+      <button id="shuffleBtn">Use demo (shuffle)</button>
+    </div>
+
+    <div id="message" class="message"></div>
+
+    <div id="result" class="result"></div>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
